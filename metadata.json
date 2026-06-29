@@ -1,0 +1,6 @@
+{
+  "name": "Storage AI",
+  "description": "An AI-powered storage storage cleaner and file manager optimizing device performance with semantic search, blur detection, secure cloud vaults, and cross-platform sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
